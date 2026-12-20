@@ -110,7 +110,7 @@ A modular, self-hostable Discord bot built around cryptocurrency utilities. Flak
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/itsfizys/Flake.git
+git clone https://github.com/shinoholic/Flake.git
 cd Flake
 ```
 
@@ -242,7 +242,7 @@ Flake/
 
 ## Credits
 
-Developed by **[itsfizys](https://github.com/itsfizys)**.
+Developed by **[shinoholic](https://github.com/shinoholic)**.
 
 ---
 

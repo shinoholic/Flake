@@ -20,7 +20,7 @@ export const config = {
                 invite:  'https://discord.com/oauth2/authorize?client_id=1516858272814993469',
                 install: 'https://discord.com/oauth2/authorize?client_id=1516858272814993469&integration_type=1&scope=applications.commands',
         },
-        watermark: 'coded by itsfizys',
+        watermark: 'coded by shinoholic',
         version: '2.0.0',
 
         tatum: {
